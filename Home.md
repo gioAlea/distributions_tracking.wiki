@@ -5,8 +5,6 @@ Welcome to the luminosity-studies wiki!
 > 12. [[Useful formulae]]
 > 2. [[Simulations chronology]]
 > 3. [[SixDesk]]
->  4. [[SixDesk input]]
->  5. [[SixDesk output files]]
 > 10. SixTrack
 >  11. [[Files]]
 > 6. Miscellaneous
