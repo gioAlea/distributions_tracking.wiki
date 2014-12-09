@@ -19,4 +19,4 @@ Welcome to the luminosity-studies wiki!
 **GOAL:** tracking bunch charge density evolution through the LHC machine aiming at obtaining from it data that can be used during the operation of the accelerator
 
 **TO DO:**
-see the [Issues](https://github.com/Alea88/luminosity-studies/issues) page
+see the [Issues](https://github.com/Alea88/distributions_tracking/issues) page
