@@ -1,0 +1,16 @@
+SIXTRACK INPUT FILES:
+
+5nosep per IP5
+
+nosep per IP1
+
+
+RISULTATI FINALI SARANNO IN:
+
+IP1DEFINITIVO 10 080 particelle 0-10 sigma
+
+
+IP5DEFINITIVO 10 080 particelle 0-10 sigma
+
+
+OFFSET: 0.1475 mrad
