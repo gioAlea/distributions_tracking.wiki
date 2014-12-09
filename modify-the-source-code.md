@@ -1,0 +1,5 @@
+- Download SixTrack
+- go in the trunk folder
+- edit the source .s - **It is a long way down the source code...**
+- compile with ./make_six gfortran [options]
+- use the executable that gets created in a new folder
