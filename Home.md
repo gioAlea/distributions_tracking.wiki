@@ -1,7 +1,6 @@
-Welcome to the luminosity-studies wiki!
-
 > # INDEX:
-> 1. [[Distributions]]
+> 1. [Ideal WorkFlow](https://drive.google.com/file/d/0B0kFNJYV1EJvdXBWX3NZcHpnNjA/view?usp=sharing)
+> 5. [[Distributions]]
 > 12. [[Useful formulae]]
 > 2. [[Simulations chronology]]
 > 3. [[SixDesk]]
