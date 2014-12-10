@@ -34,6 +34,10 @@ Here's the complete algorithm for R=1. I hope you agree it's pretty simple. It u
 `r = if u>1 then 2-u else u`
 `[r*cos(t), r*sin(t)]`
 
+### Annulus Uniform Distribution
+
+[http://stackoverflow.com/questions/9048095/create-random-number-within-an-annulus/9048443#9048443](StackOverflow discussion)
+
 ### Sphere Picking
 A simple way to randomly (uniform) distribute points on sphere is called the "hypercube rejection method". 
 To apply this to a unit cube at the origin, choose coordinates (x,y,z) each uniformly distributed on the interval [-1,1]. 
