@@ -14,6 +14,9 @@ INPUT PARAMETERS
 
 MAD-X input:
 
+
+N.B: if 6D calculation required, than activate the cavity in the mask file
+
 fort.2
 fort.34  (optional)
 fort.3	
